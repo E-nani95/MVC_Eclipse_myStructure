@@ -1,0 +1,77 @@
+1:26:21 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+1:26:21 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+1:26:21 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+1:26:21 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+1:26:21 Tab2 FinishNav3
+1:26:21 Tab2 RenderProcessGone
+1:26:21 Microsoft.UnloadController.ClearUnloadState
+1:26:21 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+1:26:21 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+1:26:21 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+1:26:21 Microsoft.UnloadController.ClearUnloadState
+1:26:21 Browser2 Close Tab2 at 0
+1:26:21 Tab2 WebContentsDestroyed
+1:26:21 Microsoft.UnloadController.TabStripEmpty
+1:26:21 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:26:21 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:26:21 Microsoft.Shutdown.OnWindowClosing
+1:26:21 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:26:21 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:26:21 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+1:26:21 Widget Closed: BrowserFrame
+1:26:21 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:26:21 Microsoft.Shutdown.OnWindowClosing
+1:26:21 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+1:26:21 Microsoft.Browser_Removed
+1:26:21 Tab3 StartNav5 #typed
+1:26:21 Tab3 FinishNav4
+1:26:21 Tab3 PageLoad
+1:26:21 Tab3 FinishNav5
+1:26:21 Tab3 PageLoad
+1:26:22 Tab3 StartNav6 #typed
+1:26:22 Tab3 FinishNav6
+1:26:22 Tab3 PageLoad
+1:26:22 Tab3 StartNav7 #typed
+1:26:22 Tab3 FinishNav7
+1:26:22 Tab3 PageLoad
+1:26:42 Tab3 StartNav8 #typed
+1:26:42 Tab3 FinishNav8
+1:26:42 Tab3 PageLoad
+1:26:42 Tab3 StartNav9 #typed
+1:26:42 Tab3 FinishNav9
+1:26:42 Tab3 PageLoad
+1:26:44 Tab3 StartNav10 #typed
+1:26:44 Tab3 FinishNav10
+1:26:44 Tab3 PageLoad
+1:26:46 Tab3 StartNav11 #typed
+1:26:46 Tab3 FinishNav11
+1:26:46 Tab3 PageLoad
+1:34:49 Tab3 StartNav12 #typed
+1:34:49 Tab3 FinishNav12
+1:34:49 Tab3 PageLoad
+1:34:51 Tab3 StartNav13 #typed
+1:34:51 Tab3 FinishNav13
+1:34:51 Tab3 PageLoad
+1:34:56 Tab3 StartNav14 #typed
+1:34:56 Tab3 FinishNav14
+1:34:56 Tab3 PageLoad
+1:35:44 Tab3 StartNav15 #typed
+1:35:44 Tab3 FinishNav15
+1:35:44 Tab3 PageLoad
+1:35:51 Tab3 StartNav16 #typed
+1:35:51 Tab3 FinishNav16
+1:35:51 Tab3 PageLoad
+1:36:05 Tab3 StartNav17 #typed
+1:36:05 Tab3 FinishNav17
+1:36:05 Tab3 PageLoad
+1:36:05 Tab3 StartNav18 #typed
+1:36:05 Tab3 FinishNav18
+1:36:05 Tab3 PageLoad
+2:08:42 Memory Pressure: Moderate
+2:08:52 Memory Pressure: Moderate
+2:33:20 Tab3 StartNav19 #typed
+2:33:20 Tab3 FinishNav19
+2:33:20 Tab3 PageLoad
+2:33:28 Tab3 StartNav20 #typed
+2:33:28 Tab3 FinishNav20
+2:33:28 Tab3 PageLoad

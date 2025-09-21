@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+						http://www.springframework.org/schema/beans/spring-beans.xsd
+						http://www.springframework.org/schema/context
+ 						http://www.springframework.org/schema/context/spring-context.xsd">
+ 	<context:annotation-config/>
+ 	<context:component-scan base-package="Prac.Dao,Prac.Service"/>
+	<bean id="real_DBConnectionInfo" class="Prac.DB.DBConnectionInfo">
+	    <property name="url" value="jdbc:mariadb://localhost:3306/practice?useSSL=false&amp;serverTimezone=UTC"/>
+	    <property name="uId" value="root"/>
+	    <property name="uPw" value="123456789a"/>
+	</bean>
+	<bean id="emsDao" class="Prac.Dao.EmsDao">
+		<!--<constructor-arg ref="real_DBConnectionInfo"/>  -->
+	</bean>
+	<bean id="emsService" class="Prac.Service.EmsService">
+		<!--<constructor-arg ref="emsDao"/>-->
+	</bean>
+
+</beans>

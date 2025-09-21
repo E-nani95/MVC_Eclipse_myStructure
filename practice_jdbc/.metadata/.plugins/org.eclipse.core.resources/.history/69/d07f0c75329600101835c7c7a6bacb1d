@@ -1,0 +1,18 @@
+package Prac.Main;
+
+import java.util.Scanner;
+
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+import Prac.Service.PracService;
+
+public class PracMain {
+
+	public static void main(String[] args) {
+		Scanner s =new Scanner(System.in);
+		ClassPathXmlApplicationContext ctx = new ClassPathXmlApplicationContext("applicationContext.xml");
+		PracService pracService = ctx.getBean("pracService",PracService.class);
+
+	}
+
+}

@@ -1,0 +1,14 @@
+package Prac.Dao;
+
+import Prac.DB.DBConnectionInfo;
+
+public class PracDao {
+	DBConnectionInfo dbInfo;
+
+	public PracDao(DBConnectionInfo dbInfo) {
+		this.dbInfo = dbInfo;
+	}
+	
+	
+
+}
